@@ -1,0 +1,5 @@
+
+{
+  "name": "AI Web Template Generator",
+  "description": "A powerful tool that accepts a single text description (e.g., 'a blue corporate landing page') and generates complete, fully styled, production-ready static HTML, CSS, and minimal JavaScript code for that web template using the Gemini API."
+}
